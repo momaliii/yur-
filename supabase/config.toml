@@ -1,0 +1,67 @@
+# Admin functions require JWT verification for security
+# ⚠️ WARNING: Setting verify_jwt = false removes gateway-level protection!
+# Your functions still check auth internally, but this is less secure.
+# Only disable for debugging - re-enable before production!
+
+[functions.admin-users]
+verify_jwt = false
+
+[functions.admin-stats]
+verify_jwt = false
+
+[functions.admin-user-action]
+verify_jwt = false
+
+[functions.admin-impersonate]
+verify_jwt = false
+
+[functions.admin-user-data]
+verify_jwt = false
+
+[functions.admin-audit]
+verify_jwt = false
+
+[functions.admin-user-bulk-action]
+verify_jwt = false
+
+[functions.admin-subscriptions-bulk]
+verify_jwt = false
+
+[functions.admin-tool-locks-bulk]
+verify_jwt = false
+
+[functions.admin-users-export]
+verify_jwt = false
+
+[functions.admin-telegram-broadcast]
+verify_jwt = false
+
+[functions.admin-telegram-config]
+verify_jwt = false
+
+[functions.admin-telegram-webhook]
+verify_jwt = false
+
+# Public functions don't require JWT (they handle their own auth/validation)
+[functions.client-report-public]
+verify_jwt = false
+
+[functions.client-report-chat]
+verify_jwt = false
+
+# Telegram bot integration
+[functions.telegram-connect]
+verify_jwt = false
+
+[functions.telegram-link-code]
+verify_jwt = false
+
+[functions.telegram-disconnect]
+verify_jwt = false
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.telegram-webhook-shared]
+verify_jwt = false
+

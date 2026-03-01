@@ -1,0 +1,5 @@
+[build]
+command = "echo 'No build needed'"
+
+[env]
+FACEBOOK_REDIRECT_URI = "http://localhost:5173/auth/facebook/callback"

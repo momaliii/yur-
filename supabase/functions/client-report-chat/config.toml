@@ -1,0 +1,2 @@
+[functions.client-report-chat]
+verify_jwt = false
